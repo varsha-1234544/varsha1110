@@ -1,4 +1,4 @@
 a = 10
 b = 30
 print(a + b)
-print("welcome to the git & github tutorial")
+print("welcome to the git & github class")
